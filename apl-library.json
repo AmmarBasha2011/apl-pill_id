@@ -1,0 +1,20 @@
+{
+  "name": "pill_id",
+  "package": "pill-id",
+  "version": "1.0.0",
+  "title": "مكتبة pill_id للغة APL",
+  "description": "مكتبة pill_id للغة APL. كلمات عربية للغة APL تلف حزمة pill_id.",
+  "entry": "pill_id_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pill-id"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pill_id"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pill_id"
+}
